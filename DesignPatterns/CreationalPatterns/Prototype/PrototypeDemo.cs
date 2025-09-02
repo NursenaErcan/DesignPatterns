@@ -1,6 +1,8 @@
 using System;
 using System.Collections.Generic;
-
+/*Mevcut bir E-Wallet nesnesinden hızlı bir şekilde yeni nesneler oluşturmak.
+Shallow copy: Referansları kopyalar → değişiklikler orijinal nesneyi etkiler
+Deep copy: Tüm nesne bağımsız olarak kopyalanır → değişiklikler orijinali etkilemez*/
 namespace DesignPatterns.CreationalPatterns.Prototype
 {
     public interface IWalletPrototype

@@ -1,6 +1,8 @@
 using System;
 using System.Collections.Generic;
-
+/* Uygulamada sadece bir tane E-Wallet nesnesi olmasını sağlamak.
+Farklı yerlerden erişildiğinde aynı cüzdan nesnesi kullanılır.
+Thread-safe olarak tasarlandı → çoklu threadlerde güvenli.*/
 namespace DesignPatterns.CreationalPatterns.Singleton
 {
     public class EWallet

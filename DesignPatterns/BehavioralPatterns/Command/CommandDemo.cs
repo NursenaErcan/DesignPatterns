@@ -1,3 +1,4 @@
+/* E-Wallet üzerinde farklı işlemleri (bakiye gösterme, ödeme yapma) nesneler olarak kapsüllemek, sırayla çalıştırmak ve invoker üzerinden yönetmek.*/
 namespace DesignPatterns.BehavioralPatterns.Command
 {
     // Command

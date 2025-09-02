@@ -1,6 +1,6 @@
 using System;
 using System.Collections.Generic;
-
+/*Farklı türde cüzdanlar (Basic, Balanced, Premium, Flexible) yaratmak ve ortak bir arayüz (IWallet) üzerinden işlem yapmak. Böylece istemci kod somut sınıflara bağımlı olmaz ve yeni cüzdan tipleri kolay eklenebilir.*/
 namespace DesignPatterns.CreationalPatterns.Factory
 {
     // Product interface

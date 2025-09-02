@@ -1,6 +1,9 @@
 using System;
 using System.Collections.Generic;
 namespace DesignPatterns.StructuralPatterns.Adapter
+/*İstemci (IPayment) MakePayment(decimal amount) metodunu kullanmak istiyor.
+Mevcut sistem (BankTransfer) ise Transfer(string accountNo, decimal amount) metoduna sahip.
+Adapter Pattern, bu uyumsuz arayüzleri birbirine bağlar.*/
 {
     // Target Arayüz: İstemcinin beklediği arayüz
     public interface IPayment

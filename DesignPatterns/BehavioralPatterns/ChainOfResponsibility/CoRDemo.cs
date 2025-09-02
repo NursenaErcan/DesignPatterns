@@ -1,5 +1,5 @@
 using System;
-
+/*Bir ödeme isteği, kullanıcı doğrulama, bakiye kontrolü, dolandırıcılık kontrolü ve ödeme işleme adımlarından geçerek başarıyla tamamlanacak. Eğer herhangi bir adım başarısız olursa zincir duracak.*/
 namespace DesignPatterns.BehavioralPatterns.ChainOfResponsibility
 {
     // Soyut Handler sınıfı

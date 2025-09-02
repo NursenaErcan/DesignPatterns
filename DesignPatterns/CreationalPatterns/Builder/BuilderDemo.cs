@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 using DesignPatterns.Utilities;
-
+/*E-Wallet nesnelerini esnek ve okunabilir bir şekilde oluşturmak. Özellikle opsiyonel parametreler (bakiye, ödeme yeteneği) olan nesneler için constructor yerine builder kullanmak avantaj sağlar.*/
 namespace DesignPatterns.CreationalPatterns.Builder
 {
 using System;

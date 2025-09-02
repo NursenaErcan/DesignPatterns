@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 using DesignPatterns.Utilities;
-
+/* Farklı türde cüzdanlar (Basic, Premium, Corporate) ve özelliklerini (ödeme, para transferi, rapor) tek bir tutarlı aile olarak üretmek. Böylece aynı tür nesneler birbiriyle uyumlu olur ve istemci kod değişmeden farklı türler kullanılabilir.*/
 namespace DesignPatterns.CreationalPatterns.AbstractFactory
 {
     // Abstract Product A - Temel cüzdan arayüzü
